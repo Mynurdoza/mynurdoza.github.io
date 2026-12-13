@@ -13,8 +13,9 @@
   <meta property="og:description"
     content="Mechanical Engineering student at BUET — Robotics, Multiphysics Simulation, and beyond." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#f4ead5" />
+  <meta name="theme-color" content="#f7efd9" />
 
+  <link rel="preload" href="images/engraving.webp" as="image" />
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,7 +24,7 @@
     rel="stylesheet" />
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=mechanical" />
 </head>
 
 <body>
@@ -31,52 +32,36 @@
   <!-- ======= NAVBAR ======= -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo" id="nav-logo">
-        <span class="logo-mark">KM</span><span class="accent-dot">.</span>
+      <a href="#hero" class="nav-logo" id="nav-logo" aria-label="K.M. Mynurdoza home">
+        <i class="fa-solid fa-gear"></i><span class="logo-mark">KM.</span>
       </a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#achievements" class="nav-link">Achievements</a></li>
         <li><a href="#eca" class="nav-link">Activities</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-link">Contact <i class="fa-solid fa-arrow-down"></i></a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- ======= HERO ======= -->
-  <section id="hero" class="hero" aria-label="Hero section">
-    <div class="hero-sunburst" aria-hidden="true"></div>
-
-    <div class="hero-content">
+  <main>
+  <section id="hero" class="hero" aria-label="Introduction">
+    <div class="hero-content container">
       <div class="hero-text">
-        <div class="hero-greeting">Hello, I'm</div>
-        <h1 class="hero-name">K.M. <span class="hero-name-accent">Mynurdoza</span></h1>
-        <p class="hero-tagline">
-          <span class="tagline-word">Engineer</span>
-          <span class="tagline-dot"></span>
-          <span class="tagline-word">Builder</span>
-          <span class="tagline-dot"></span>
-          <span class="tagline-word">Explorer</span>
-        </p>
-        <p class="hero-sub">
-          Mechanical Engineering @ <strong>BUET</strong> &nbsp;&bull;&nbsp; Robotics &amp; Automation &nbsp;&bull;&nbsp; Multiphysics Simulation
-        </p>
-
+        <div class="hero-greeting">Mechanical Engineering <span>/</span> BUET</div>
+        <h1 class="hero-name">K.M. <span>Mynurdoza</span></h1>
+        <p class="hero-tagline">Engineer <b></b> Builder <b></b> Explorer</p>
+        <p class="hero-sub">I build robotic systems and use simulation to study how machines move, heat up and fail.</p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
-            <i class="fa-solid fa-rocket"></i> Explore Work
-          </a>
-          <a href="#contact" class="btn btn-outline" id="hero-cta-contact">
-            <i class="fa-solid fa-paper-plane"></i> Get in Touch
-          </a>
+          <a href="#projects" class="btn btn-primary" id="hero-cta-projects">View projects <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#contact" class="btn btn-outline" id="hero-cta-contact">Get in touch <i class="fa-regular fa-envelope"></i></a>
         </div>
-
         <div class="hero-socials">
           <a href="mailto:mynurdoza@gmail.com" class="social-icon" aria-label="Email" id="social-email">
             <i class="fa-solid fa-envelope"></i>
@@ -90,47 +75,268 @@
         </div>
       </div>
 
-      <div class="hero-photo-container">
-        <div class="hero-arch">
-          <div class="hero-photo" id="hero-photo-slot">
-            <img src="images/profile.jpg?v=3" alt="K.M. Mynurdoza" id="hero-img"
-              onerror="this.style.display='none';this.parentElement.classList.add('no-photo')" />
-            <div class="photo-fallback"><span>KM</span></div>
-          </div>
-        </div>
-        <div class="hero-sticker" aria-hidden="true">BUET<small>Mech. Engg.</small></div>
-      </div>
+      <svg class="assembly" viewBox="-334 -269 675 551" role="img" aria-label="K.M. Mynurdoza in a three-gear illustration" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round">
+    <defs>
+      <clipPath id="port"><circle r="145"/></clipPath>
+      <circle id="bore" cy="-33" r="10" fill="var(--paper)" stroke-width="2.7"/>
+      <g id="hub" fill="var(--cream)">
+        <circle r="22"/>
+        <path d="M-12 -7V7L0 14 12 7V-7L0 -14Z" stroke-width="2"/>
+        <circle r="6" fill="currentColor" stroke="none"/>
+      </g>
+      <g id="fastener" transform="translate(0 -161)">
+        <circle r="8.5" fill="var(--cream)" stroke-width="2.5"/>
+        <path d="M-4 4L4 -4" stroke-width="2.5"/>
+      </g>
+      <g id="datum" stroke-width="1.8"><circle r="5"/><path d="M-13 0H13M0 -13V13"/></g>
+    </defs>
+    <g stroke-width="1.5" opacity=".68">
+      <circle r="225" stroke-dasharray="11 6 2 6"/>
+      <path d="M-308 0H315 M0 -260V258 M-311 225L314 -210" stroke-dasharray="17 5 3 5"/>
+      <use href="#datum" x="-299" y="-238"/><use href="#datum" x="307" y="243"/>
+      <path d="M-219 24A220 220 0 0 1 -86 -202 M219 -24A220 220 0 0 1 86 202" stroke="var(--orange-deep)" stroke-width="3"/>
+      <path d="M-80 -205l-12 13 -7 -13z M80 205l12 -13 7 13z" fill="var(--orange-deep)" stroke="none"/>
+    </g>
+    <g class="gear-set">
+      <g class="wheel" style="--turn: 45deg">
+        <path d="M176.1,-17.3 176.6,-11.8 179.2,-10.2 189.1,-9.5 203.1,-6.0 203.9,-4.6 203.9,4.6 203.1,6.0 189.1,9.5 179.2,10.2 176.6,11.8 176.1,17.3 175.5,22.9 177.8,24.9 187.3,27.6 200.3,33.7 200.9,35.3 199.1,44.3 198.0,45.5 183.6,46.2 173.8,45.0 170.9,46.0 169.4,51.4 167.7,56.7 169.5,59.1 178.4,63.6 189.9,72.2 190.2,73.8 186.7,82.3 185.3,83.2 171.1,81.1 161.7,78.0 158.6,78.5 156.1,83.4 153.4,88.3 154.7,91.1 162.5,97.2 172.2,107.8 172.1,109.5 167.0,117.1 165.5,117.8 152.0,113.0 143.3,108.1 140.3,107.9 136.8,112.3 133.2,116.5 134.0,119.5 140.4,127.0 147.8,139.4 147.5,141.0 141.0,147.5 139.4,147.8 127.0,140.4 119.5,134.0 116.5,133.2 112.3,136.8 107.9,140.3 108.1,143.3 113.0,152.0 117.8,165.5 117.1,167.0 109.5,172.1 107.8,172.2 97.2,162.5 91.1,154.7 88.3,153.4 83.4,156.1 78.5,158.6 78.0,161.7 81.1,171.1 83.2,185.3 82.3,186.7 73.8,190.2 72.2,189.9 63.6,178.4 59.1,169.5 56.7,167.7 51.4,169.4 46.0,170.9 45.0,173.8 46.2,183.6 45.5,198.0 44.3,199.1 35.3,200.9 33.7,200.3 27.6,187.3 24.9,177.8 22.9,175.5 17.3,176.1 11.8,176.6 10.2,179.2 9.5,189.1 6.0,203.1 4.6,203.9 -4.6,203.9 -6.0,203.1 -9.5,189.1 -10.2,179.2 -11.8,176.6 -17.3,176.1 -22.9,175.5 -24.9,177.8 -27.6,187.3 -33.7,200.3 -35.3,200.9 -44.3,199.1 -45.5,198.0 -46.2,183.6 -45.0,173.8 -46.0,170.9 -51.4,169.4 -56.7,167.7 -59.1,169.5 -63.6,178.4 -72.2,189.9 -73.8,190.2 -82.3,186.7 -83.2,185.3 -81.1,171.1 -78.0,161.7 -78.5,158.6 -83.4,156.1 -88.3,153.4 -91.1,154.7 -97.2,162.5 -107.8,172.2 -109.5,172.1 -117.1,167.0 -117.8,165.5 -113.0,152.0 -108.1,143.3 -107.9,140.3 -112.3,136.8 -116.5,133.2 -119.5,134.0 -127.0,140.4 -139.4,147.8 -141.0,147.5 -147.5,141.0 -147.8,139.4 -140.4,127.0 -134.0,119.5 -133.2,116.5 -136.8,112.3 -140.3,107.9 -143.3,108.1 -152.0,113.0 -165.5,117.8 -167.0,117.1 -172.1,109.5 -172.2,107.8 -162.5,97.2 -154.7,91.1 -153.4,88.3 -156.1,83.4 -158.6,78.5 -161.7,78.0 -171.1,81.1 -185.3,83.2 -186.7,82.3 -190.2,73.8 -189.9,72.2 -178.4,63.6 -169.5,59.1 -167.7,56.7 -169.4,51.4 -170.9,46.0 -173.8,45.0 -183.6,46.2 -198.0,45.5 -199.1,44.3 -200.9,35.3 -200.3,33.7 -187.3,27.6 -177.8,24.9 -175.5,22.9 -176.1,17.3 -176.6,11.8 -179.2,10.2 -189.1,9.5 -203.1,6.0 -203.9,4.6 -203.9,-4.6 -203.1,-6.0 -189.1,-9.5 -179.2,-10.2 -176.6,-11.8 -176.1,-17.3 -175.5,-22.9 -177.8,-24.9 -187.3,-27.6 -200.3,-33.7 -200.9,-35.3 -199.1,-44.3 -198.0,-45.5 -183.6,-46.2 -173.8,-45.0 -170.9,-46.0 -169.4,-51.4 -167.7,-56.7 -169.5,-59.1 -178.4,-63.6 -189.9,-72.2 -190.2,-73.8 -186.7,-82.3 -185.3,-83.2 -171.1,-81.1 -161.7,-78.0 -158.6,-78.5 -156.1,-83.4 -153.4,-88.3 -154.7,-91.1 -162.5,-97.2 -172.2,-107.8 -172.1,-109.5 -167.0,-117.1 -165.5,-117.8 -152.0,-113.0 -143.3,-108.1 -140.3,-107.9 -136.8,-112.3 -133.2,-116.5 -134.0,-119.5 -140.4,-127.0 -147.8,-139.4 -147.5,-141.0 -141.0,-147.5 -139.4,-147.8 -127.0,-140.4 -119.5,-134.0 -116.5,-133.2 -112.3,-136.8 -107.9,-140.3 -108.1,-143.3 -113.0,-152.0 -117.8,-165.5 -117.1,-167.0 -109.5,-172.1 -107.8,-172.2 -97.2,-162.5 -91.1,-154.7 -88.3,-153.4 -83.4,-156.1 -78.5,-158.6 -78.0,-161.7 -81.1,-171.1 -83.2,-185.3 -82.3,-186.7 -73.8,-190.2 -72.2,-189.9 -63.6,-178.4 -59.1,-169.5 -56.7,-167.7 -51.4,-169.4 -46.0,-170.9 -45.0,-173.8 -46.2,-183.6 -45.5,-198.0 -44.3,-199.1 -35.3,-200.9 -33.7,-200.3 -27.6,-187.3 -24.9,-177.8 -22.9,-175.5 -17.3,-176.1 -11.8,-176.6 -10.2,-179.2 -9.5,-189.1 -6.0,-203.1 -4.6,-203.9 4.6,-203.9 6.0,-203.1 9.5,-189.1 10.2,-179.2 11.8,-176.6 17.3,-176.1 22.9,-175.5 24.9,-177.8 27.6,-187.3 33.7,-200.3 35.3,-200.9 44.3,-199.1 45.5,-198.0 46.2,-183.6 45.0,-173.8 46.0,-170.9 51.4,-169.4 56.7,-167.7 59.1,-169.5 63.6,-178.4 72.2,-189.9 73.8,-190.2 82.3,-186.7 83.2,-185.3 81.1,-171.1 78.0,-161.7 78.5,-158.6 83.4,-156.1 88.3,-153.4 91.1,-154.7 97.2,-162.5 107.8,-172.2 109.5,-172.1 117.1,-167.0 117.8,-165.5 113.0,-152.0 108.1,-143.3 107.9,-140.3 112.3,-136.8 116.5,-133.2 119.5,-134.0 127.0,-140.4 139.4,-147.8 141.0,-147.5 147.5,-141.0 147.8,-139.4 140.4,-127.0 134.0,-119.5 133.2,-116.5 136.8,-112.3 140.3,-107.9 143.3,-108.1 152.0,-113.0 165.5,-117.8 167.0,-117.1 172.1,-109.5 172.2,-107.8 162.5,-97.2 154.7,-91.1 153.4,-88.3 156.1,-83.4 158.6,-78.5 161.7,-78.0 171.1,-81.1 185.3,-83.2 186.7,-82.3 190.2,-73.8 189.9,-72.2 178.4,-63.6 169.5,-59.1 167.7,-56.7 169.4,-51.4 170.9,-46.0 173.8,-45.0 183.6,-46.2 198.0,-45.5 199.1,-44.3 200.9,-35.3 200.3,-33.7 187.3,-27.6 177.8,-24.9 175.5,-22.9Z" fill="var(--paper-deep)"/>
+        <circle r="174" fill="var(--cream)" stroke-width="2"/>
+        <circle r="161" stroke-width="16" stroke-dasharray="1.4 8.716"/>
+        <circle r="149" stroke-width="5"/>
+        <use href="#fastener" transform="rotate(0)"/>
+          <use href="#fastener" transform="rotate(45)"/>
+          <use href="#fastener" transform="rotate(90)"/>
+          <use href="#fastener" transform="rotate(135)"/>
+          <use href="#fastener" transform="rotate(180)"/>
+          <use href="#fastener" transform="rotate(225)"/>
+          <use href="#fastener" transform="rotate(270)"/>
+          <use href="#fastener" transform="rotate(315)"/>
+      </g>
+      <g transform="translate(-223.29 162.23) rotate(23.14)">
+        <g class="wheel" style="--turn: -102.8571deg">
+          <path d="M67.3,-15.4 68.2,-10.5 70.9,-9.3 80.8,-9.3 94.9,-6.4 95.9,-5.0 95.9,5.0 94.9,6.4 80.8,9.3 70.9,9.3 68.2,10.5 67.3,15.4 66.0,20.1 67.9,22.4 76.9,26.7 88.3,35.4 88.5,37.1 84.2,46.1 82.8,47.0 68.8,43.4 59.9,39.1 56.9,39.0 53.9,43.0 50.7,46.8 51.5,49.7 57.7,57.4 64.2,70.2 63.6,71.9 55.9,78.0 54.2,78.2 43.1,69.0 37.0,61.2 34.3,59.9 29.9,62.2 25.4,64.2 24.8,67.1 27.0,76.7 27.4,91.1 26.2,92.4 16.5,94.6 14.9,94.0 8.9,80.9 6.7,71.2 5.0,68.8 0.0,69.0 -5.0,68.8 -6.7,71.2 -8.9,80.9 -14.9,94.0 -16.5,94.6 -26.2,92.4 -27.4,91.1 -27.0,76.7 -24.8,67.1 -25.4,64.2 -29.9,62.2 -34.3,59.9 -37.0,61.2 -43.1,69.0 -54.2,78.2 -55.9,78.0 -63.6,71.9 -64.2,70.2 -57.7,57.4 -51.5,49.7 -50.7,46.8 -53.9,43.0 -56.9,39.0 -59.9,39.1 -68.8,43.4 -82.8,47.0 -84.2,46.1 -88.5,37.1 -88.3,35.4 -76.9,26.7 -67.9,22.4 -66.0,20.1 -67.3,15.4 -68.2,10.5 -70.9,9.3 -80.8,9.3 -94.9,6.4 -95.9,5.0 -95.9,-5.0 -94.9,-6.4 -80.8,-9.3 -70.9,-9.3 -68.2,-10.5 -67.3,-15.4 -66.0,-20.1 -67.9,-22.4 -76.9,-26.7 -88.3,-35.4 -88.5,-37.1 -84.2,-46.1 -82.8,-47.0 -68.8,-43.4 -59.9,-39.1 -56.9,-39.0 -53.9,-43.0 -50.7,-46.8 -51.5,-49.7 -57.7,-57.4 -64.2,-70.2 -63.6,-71.9 -55.9,-78.0 -54.2,-78.2 -43.1,-69.0 -37.0,-61.2 -34.3,-59.9 -29.9,-62.2 -25.4,-64.2 -24.8,-67.1 -27.0,-76.7 -27.4,-91.1 -26.2,-92.4 -16.5,-94.6 -14.9,-94.0 -8.9,-80.9 -6.7,-71.2 -5.0,-68.8 -0.0,-69.0 5.0,-68.8 6.7,-71.2 8.9,-80.9 14.9,-94.0 16.5,-94.6 26.2,-92.4 27.4,-91.1 27.0,-76.7 24.8,-67.1 25.4,-64.2 29.9,-62.2 34.3,-59.9 37.0,-61.2 43.1,-69.0 54.2,-78.2 55.9,-78.0 63.6,-71.9 64.2,-70.2 57.7,-57.4 51.5,-49.7 50.7,-46.8 53.9,-43.0 56.9,-39.0 59.9,-39.1 68.8,-43.4 82.8,-47.0 84.2,-46.1 88.5,-37.1 88.3,-35.4 76.9,-26.7 67.9,-22.4 66.0,-20.1Z" fill="var(--teal)"/>
+          <circle r="62" stroke-width="1.7"/>
+          <g transform="scale(1.24)">
+            <use href="#bore" transform="rotate(0)"/>
+          <use href="#bore" transform="rotate(60)"/>
+          <use href="#bore" transform="rotate(120)"/>
+          <use href="#bore" transform="rotate(180)"/>
+          <use href="#bore" transform="rotate(240)"/>
+          <use href="#bore" transform="rotate(300)"/>
+          </g>
+          <use href="#hub"/>
+        </g>
+      </g>
+      <g transform="translate(221.41 -143.78) rotate(14.00)">
+        <g class="wheel" style="--turn: -120.0000deg">
+          <path d="M55.1,-14.8 56.1,-10.1 58.8,-9.0 68.7,-9.2 82.9,-6.5 83.8,-5.1 83.8,5.1 82.9,6.5 68.7,9.2 58.8,9.0 56.1,10.1 55.1,14.8 53.6,19.3 55.5,21.6 64.1,26.4 75.1,35.8 75.1,37.5 70.1,46.3 68.5,47.1 54.9,42.4 46.5,37.2 43.5,36.8 40.3,40.3 36.8,43.5 37.2,46.5 42.4,54.9 47.1,68.5 46.3,70.1 37.5,75.1 35.8,75.1 26.4,64.1 21.6,55.5 19.3,53.6 14.8,55.1 10.1,56.1 9.0,58.8 9.2,68.7 6.5,82.9 5.1,83.8 -5.1,83.8 -6.5,82.9 -9.2,68.7 -9.0,58.8 -10.1,56.1 -14.8,55.1 -19.3,53.6 -21.6,55.5 -26.4,64.1 -35.8,75.1 -37.5,75.1 -46.3,70.1 -47.1,68.5 -42.4,54.9 -37.2,46.5 -36.8,43.5 -40.3,40.3 -43.5,36.8 -46.5,37.2 -54.9,42.4 -68.5,47.1 -70.1,46.3 -75.1,37.5 -75.1,35.8 -64.1,26.4 -55.5,21.6 -53.6,19.3 -55.1,14.8 -56.1,10.1 -58.8,9.0 -68.7,9.2 -82.9,6.5 -83.8,5.1 -83.8,-5.1 -82.9,-6.5 -68.7,-9.2 -58.8,-9.0 -56.1,-10.1 -55.1,-14.8 -53.6,-19.3 -55.5,-21.6 -64.1,-26.4 -75.1,-35.8 -75.1,-37.5 -70.1,-46.3 -68.5,-47.1 -54.9,-42.4 -46.5,-37.2 -43.5,-36.8 -40.3,-40.3 -36.8,-43.5 -37.2,-46.5 -42.4,-54.9 -47.1,-68.5 -46.3,-70.1 -37.5,-75.1 -35.8,-75.1 -26.4,-64.1 -21.6,-55.5 -19.3,-53.6 -14.8,-55.1 -10.1,-56.1 -9.0,-58.8 -9.2,-68.7 -6.5,-82.9 -5.1,-83.8 5.1,-83.8 6.5,-82.9 9.2,-68.7 9.0,-58.8 10.1,-56.1 14.8,-55.1 19.3,-53.6 21.6,-55.5 26.4,-64.1 35.8,-75.1 37.5,-75.1 46.3,-70.1 47.1,-68.5 42.4,-54.9 37.2,-46.5 36.8,-43.5 40.3,-40.3 43.5,-36.8 46.5,-37.2 54.9,-42.4 68.5,-47.1 70.1,-46.3 75.1,-37.5 75.1,-35.8 64.1,-26.4 55.5,-21.6 53.6,-19.3Z" fill="var(--mustard)"/>
+          <circle r="50" stroke-width="1.7"/>
+          <g transform="scale(1.00)">
+            <use href="#bore" transform="rotate(0)"/>
+          <use href="#bore" transform="rotate(60)"/>
+          <use href="#bore" transform="rotate(120)"/>
+          <use href="#bore" transform="rotate(180)"/>
+          <use href="#bore" transform="rotate(240)"/>
+          <use href="#bore" transform="rotate(300)"/>
+          </g>
+          <use href="#hub"/>
+        </g>
+      </g>
+    </g>
+    <image href="images/engraving.webp" x="-145" y="-145" width="290" height="290" clip-path="url(#port)"/>
+    <circle r="145"/>
+    <g stroke-width="1.8">
+      <path d="M-134 -106l-79 -76h-86 M141 88l80 59h87 M-135 242H162 M-135 230v24 M162 230v24"/>
+      <circle cx="-134" cy="-106" r="4" fill="currentColor"/>
+      <circle cx="141" cy="88" r="4" fill="currentColor"/>
+      <path d="M-135 242l12 -4v8z M162 242l-12 -4v8z" fill="currentColor"/>
+    </g>
+    <rect x="-91" y="230" width="208" height="24" fill="var(--paper)" stroke="none"/>
+    <g class="draft-notes" fill="currentColor" stroke="none">
+      <text x="-299" y="-191">32T</text>
+      <text x="228" y="138">RIM</text>
+      <text x="13" y="248" text-anchor="middle">FIG. 01 / DRIVE</text>
+    </g>
+  </svg>
     </div>
-
-    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
-      <div class="scroll-mouse">
-        <div class="scroll-wheel"></div>
-      </div>
-      <span>Scroll</span>
-    </a>
   </section>
 
-  <!-- ======= TICKER ======= -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <div class="marquee-group"><span>Robotics</span><i>&#10022;</i><span>Multiphysics Simulation</span><i>&#10022;</i><span>FEA / CFD</span><i>&#10022;</i><span>SolidWorks</span><i>&#10022;</i><span>COMSOL</span><i>&#10022;</i><span>Embedded Systems</span><i>&#10022;</i><span>Chess</span><i>&#10022;</i><span>Astronomy</span><i>&#10022;</i></div>
-      <div class="marquee-group"><span>Robotics</span><i>&#10022;</i><span>Multiphysics Simulation</span><i>&#10022;</i><span>FEA / CFD</span><i>&#10022;</i><span>SolidWorks</span><i>&#10022;</i><span>COMSOL</span><i>&#10022;</i><span>Embedded Systems</span><i>&#10022;</i><span>Chess</span><i>&#10022;</i><span>Astronomy</span><i>&#10022;</i></div>
+  <nav class="project-strip" aria-label="Jump to a project">
+    <div class="container">
+      <a href="#project-beyond-horizon">
+        <svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path d="M30 40L17 62m14-22 14 22M32 40v21M21 54h18"/>
+      <g transform="rotate(-28 32 28)"><path d="M3 25h10v6H3zM13 22h39v12H13zM22 23v10M45 23v10"/>
+      <path class="accent" d="M51 19h9v18h-9zM13 20h5v16h-5z"/></g>
+      <circle cx="32" cy="36" r="5" class="accent"/><path d="M12 10v10m-5-5h10M32 2v6m-3-3h6"/></svg>
+        <span><small>01 / Robotics</small>Beyond Horizon</span>
+      </a>
+      <a href="#capacitors">
+        <svg id="diagram-capacitors" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path d="M12 19v31a20 9 0 0 0 40 0V19M12 46a20 9 0 0 0 40 0M18 30v15m4-13v15"/>
+      <ellipse cx="32" cy="19" rx="20" ry="9"/>
+      <path class="accent" d="M20 18V7q3-3 6 0v11q-3 3-6 0z M38 18V7q3-3 6 0v11q-3 3-6 0z"/>
+      <path d="M34 39h9M37 31v8m3 0v9m-5-14v10m7-10v10"/></svg>
+        <span><small>02 / Heat transfer</small>DC-Link Capacitors</span>
+      </a>
+      <a href="#solder">
+        <svg id="diagram-solder" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path d="M5 42l26 13 28-13v6L31 61 5 48zM31 55v6M5 42l12-6m42 6-12-6"/>
+      <path class="accent" d="M5 30l26 13 28-13v4L31 47 5 34zM31 43v4M5 30l12-6m42 6-12-6"/>
+      <path d="M6 18L32 5l26 13-26 13zM6 18v4l26 13 26-13v-4M32 31v4M18 18l14-7 14 7-14 7z"/></svg>
+        <span><small>03 / Fatigue analysis</small>Solder Joints</span>
+      </a>
+      <a href="#beam">
+        <svg id="diagram-beam" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path d="M3 31h58v5H3zM11 36l-7 10h14zM53 36l-7 10h14zM3 50h16m26 0h16"/>
+      <path class="accent" d="M12 9v16m-4-5 4 5 4-5M32 9v16m-4-5 4 5 4-5M52 9v16m-4-5 4 5 4-5"/>
+      <path class="accent" stroke-dasharray="3 4" d="M11 36Q32 72 53 36"/></svg>
+        <span><small>04 / Python solver</small>Beam Deflection</span>
+      </a>
     </div>
-  </div>
+  </nav>
+
+  <!-- ======= PROJECTS ======= -->
+  <section id="projects" class="section" aria-label="Projects section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">01 / Projects</span>
+        <h2 class="section-title">Engineering Projects</h2>
+      </div>
+
+      <!-- Featured Telescope Project with Image Slider -->
+      <div class="project-featured retro-card" id="project-beyond-horizon">
+        <div class="project-gallery" role="group" aria-label="Telescope photos">
+          <div class="project-slider" id="project-slider" aria-live="off">
+            <div class="slide active">
+              <img src="images/telescope.webp" loading="lazy" decoding="async" alt="Beyond Horizon Automated Telescope Mount" />
+              <div class="slide-caption">Dual-axis Alt-Azimuth mount during field testing</div>
+            </div>
+            <div class="slide">
+              <img src="images/IMG-20260926-WA0003.jpg" alt="Beyond Horizon Telescope in Action" />
+              <div class="slide-caption">Optics assembly &amp; motorized motion control subsystem</div>
+            </div>
+            <div class="slide">
+              <img src="images/jahurul_sir.jpg" alt="Telescope system review with Prof. Jahurul Islam" />
+              <div class="slide-caption">Telescope system presentation &amp; demonstration</div>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn prev" id="slider-prev" aria-label="Previous image">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="slider-dots" id="slider-dots">
+              <button class="dot active" aria-current="true" data-i="0" aria-label="Slide 1"></button>
+              <button class="dot" data-i="1" aria-label="Slide 2"></button>
+              <button class="dot" data-i="2" aria-label="Slide 3"></button>
+            </div>
+            <button class="slider-btn next" id="slider-next" aria-label="Next image">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <button class="slider-btn" id="slider-play" aria-label="Pause slideshow">
+              <i class="fa-solid fa-pause"></i>
+            </button>
+          </div>
+          <div class="featured-badge"><i class="fa-solid fa-star"></i> Flagship Project</div>
+        </div>
+
+        <div class="project-info">
+          <div class="project-meta-row">
+            <span class="project-year"><i class="fa-regular fa-calendar"></i> 2024 &ndash; 2026</span>
+            <span class="project-category"><i class="fa-solid fa-microchip"></i> Robotics &amp; Optics</span>
+          </div>
+          <h3 class="project-title">Beyond Horizon</h3>
+          <p class="project-subtitle">Automated alt-azimuth telescope mount for celestial tracking</p>
+          <p class="project-desc">
+            Engineered and fabricated a dual-axis motorized robotic mount for a custom refractor telescope (D80F900 doublet optical lens assembly). Synthesized custom high-ratio reduction gear trains in SolidWorks to minimize backlash and dampen tracking vibrations.
+          </p>
+          <p class="project-desc">
+            Programmed embedded C++ firmware on an ESP32 executing real-time equatorial coordinates (Right Ascension / Declination) to topocentric horizon coordinates (Altitude / Azimuth) transformations. Validated structural deflection and thermal gradient effects in COMSOL Multiphysics to guarantee optical axis collinearity.
+          </p>
+          <div class="tag-row">
+            <span class="tag accent">ESP32 Firmware</span>
+            <span class="tag accent">SolidWorks CAD</span>
+            <span class="tag accent">COMSOL FEA</span>
+            <span class="tag accent">Coordinate Kinematics</span>
+            <span class="tag accent">Precision Steppers</span>
+            <span class="tag accent">Closed-Loop Control</span>
+          </div>
+          <div class="project-cta-row">
+            <a href="https://github.com/Mynurdoza/Beyond_Horizon_1" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="link-beyond-horizon">
+              <i class="fa-brands fa-github"></i> View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Additional Engineering & Research Projects Subgrid -->
+      <div class="projects-subgrid">
+        <!-- Project 1: Ongoing DC-Link Capacitor Research -->
+        <div class="sub-project-card retro-card" id="capacitors">
+          <svg class="sub-project-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#diagram-capacitors"/></svg>
+          <div class="sub-project-content">
+            <span class="sub-project-type">Ongoing Research · Thermofluid &amp; FEA Modeling</span>
+            <h3 class="sub-project-title">Electro-Thermal &amp; Conjugate Heat Transfer in DC-Link Capacitors</h3>
+            <p class="sub-project-desc">
+              Developing 3D coupled finite element numerical models in COMSOL Multiphysics to investigate internal electro-thermal dissipation, core hotspot genesis, and convective dielectric fluid circulation in polypropylene film DC-link capacitors utilized in high-voltage traction converters. Analyzing cooling channel geometries and forced circulation flow paths to mitigate dielectric breakdown risks.
+            </p>
+            <div class="tag-row">
+              <span class="tag accent">Ongoing Research</span>
+              <span class="tag">COMSOL Multiphysics</span>
+              <span class="tag">Conjugate Heat Transfer</span>
+              <span class="tag">DC-Link Capacitors</span>
+              <span class="tag">CFD &amp; Thermal Dissipation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Power Module Solder Joints -->
+        <div class="sub-project-card retro-card" id="solder">
+          <svg class="sub-project-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#diagram-solder"/></svg>
+          <div class="sub-project-content">
+            <span class="sub-project-type">FEA &amp; Reliability Simulation</span>
+            <h3 class="sub-project-title">Thermomechanical Simulation of Power Module Solder Joints</h3>
+            <p class="sub-project-desc">
+              Constructed a 2D half-symmetry coupled thermal-structural FEA model in COMSOL Multiphysics replicating failure mechanisms in Single-Sided Cooling (SSC) power modules. Implemented nonlinear Anand Viscoplasticity for 60Sn40Pb solder and Morrow fatigue model to predict thermal cycle lifetimes under cyclic thermal loading (&Delta;T<sub>j</sub> &approx; 120&deg;C).
+            </p>
+            <div class="tag-row">
+              <span class="tag">COMSOL Multiphysics</span>
+              <span class="tag">Anand Viscoplasticity</span>
+              <span class="tag">Morrow Fatigue</span>
+              <span class="tag">Thermal-Stress Coupling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Macaulay Beam Deflection Solver -->
+        <div class="sub-project-card retro-card" id="beam">
+          <svg class="sub-project-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#diagram-beam"/></svg>
+          <div class="sub-project-content">
+            <span class="sub-project-type">Computational Mechanics Engine</span>
+            <h3 class="sub-project-title">Beam Deflection Solver via Macaulay's Singularity Method</h3>
+            <p class="sub-project-desc">
+              Developed a unified Python structural analysis engine utilizing Macaulay bracketed singularity functions. Eliminates manual multi-segment boundary matching and automates continuous shear force diagrams (SFD), bending moment diagrams (BMD), and elastic deflection profiles under complex multi-point loads and moments.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Boundary Value Formulations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ======= ABOUT ======= -->
   <section id="about" class="section" aria-label="About section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">01 &mdash; About</span>
-        <h2 class="section-title">Who Am I?</h2>
-        <div class="section-title-line"></div>
+        <span class="section-label">02 / About</span>
+        <h2 class="section-title">About Me</h2>
       </div>
 
       <div class="about-grid">
         <div class="about-photo-wrap">
           <div class="about-photo retro-card">
-            <img src="images/about.jpg" loading="lazy" decoding="async" alt="K.M. Mynurdoza at BUET" id="about-img" />
+            <img src="images/campus.webp" loading="lazy" decoding="async" alt="K.M. Mynurdoza at BUET" id="about-img" />
           </div>
           <div class="about-location-badge retro-card">
             <i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh
@@ -156,9 +362,8 @@
   <section id="education" class="section" aria-label="Education section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">02 &mdash; Education</span>
+        <span class="section-label">03 / Education</span>
         <h2 class="section-title">Academic Journey</h2>
-        <div class="section-title-line"></div>
       </div>
 
       <div class="timeline">
@@ -228,9 +433,8 @@
   <section id="skills" class="section" aria-label="Skills section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">03 &mdash; Skills</span>
+        <span class="section-label">04 / Skills</span>
         <h2 class="section-title">Technical Expertise</h2>
-        <div class="section-title-line"></div>
       </div>
 
       <div class="skills-grid">
@@ -319,144 +523,12 @@
     </div>
   </section>
 
-  <!-- ======= PROJECTS ======= -->
-  <section id="projects" class="section" aria-label="Projects section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">04 &mdash; Projects</span>
-        <h2 class="section-title">Engineering Innovations</h2>
-        <div class="section-title-line"></div>
-      </div>
-
-      <!-- Featured Telescope Project with Image Slider -->
-      <div class="project-featured retro-card" id="project-beyond-horizon">
-        <div class="project-gallery">
-          <div class="project-slider" id="project-slider">
-            <div class="slide active">
-              <img src="images/20260926_171130.jpg" loading="lazy" decoding="async" alt="Beyond Horizon Automated Telescope Mount" />
-              <div class="slide-caption">Dual-axis Alt-Azimuth mount during field testing</div>
-            </div>
-            <div class="slide">
-              <img src="images/IMG-20260926-WA0003.jpg" alt="Beyond Horizon Telescope in Action" />
-              <div class="slide-caption">Optics assembly &amp; motorized motion control subsystem</div>
-            </div>
-            <div class="slide">
-              <img src="images/jahurul_sir.jpg" alt="Telescope system review with Prof. Jahurul Islam" />
-              <div class="slide-caption">Telescope system presentation &amp; demonstration</div>
-            </div>
-          </div>
-          <div class="slider-controls">
-            <button class="slider-btn prev" id="slider-prev" aria-label="Previous image">
-              <i class="fa-solid fa-chevron-left"></i>
-            </button>
-            <div class="slider-dots" id="slider-dots">
-              <button class="dot active" data-i="0" aria-label="Slide 1"></button>
-              <button class="dot" data-i="1" aria-label="Slide 2"></button>
-              <button class="dot" data-i="2" aria-label="Slide 3"></button>
-            </div>
-            <button class="slider-btn next" id="slider-next" aria-label="Next image">
-              <i class="fa-solid fa-chevron-right"></i>
-            </button>
-          </div>
-          <div class="featured-badge"><i class="fa-solid fa-star"></i> Flagship Project</div>
-        </div>
-
-        <div class="project-info">
-          <div class="project-meta-row">
-            <span class="project-year"><i class="fa-regular fa-calendar"></i> 2024 &ndash; 2026</span>
-            <span class="project-category"><i class="fa-solid fa-microchip"></i> Robotics &amp; Optics</span>
-          </div>
-          <h3 class="project-title">"Beyond Horizon" &mdash; Automated Smart Alt-Azimuth Robotic Mount</h3>
-          <p class="project-subtitle">Automated Celestial Acquisition &amp; High-Precision Tracking System</p>
-          <p class="project-desc">
-            Engineered and fabricated a dual-axis motorized robotic mount for a custom refractor telescope (D80F900 doublet optical lens assembly). Synthesized custom high-ratio reduction gear trains in SolidWorks to minimize backlash and dampen tracking vibrations.
-          </p>
-          <p class="project-desc">
-            Programmed embedded C++ firmware on an ESP32 executing real-time equatorial coordinates (Right Ascension / Declination) to topocentric horizon coordinates (Altitude / Azimuth) transformations. Validated structural deflection and thermal gradient effects in COMSOL Multiphysics to guarantee optical axis collinearity.
-          </p>
-          <div class="tag-row">
-            <span class="tag accent">ESP32 Firmware</span>
-            <span class="tag accent">SolidWorks CAD</span>
-            <span class="tag accent">COMSOL FEA</span>
-            <span class="tag accent">Coordinate Kinematics</span>
-            <span class="tag accent">Precision Steppers</span>
-            <span class="tag accent">Closed-Loop Control</span>
-          </div>
-          <div class="project-cta-row">
-            <a href="https://github.com/Mynurdoza/Beyond_Horizon_1" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="link-beyond-horizon">
-              <i class="fa-brands fa-github"></i> View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Additional Engineering & Research Projects Subgrid -->
-      <div class="projects-subgrid">
-        <!-- Project 1: Ongoing DC-Link Capacitor Research -->
-        <div class="sub-project-card retro-card">
-          <div class="sub-project-icon"><i class="fa-solid fa-bolt"></i></div>
-          <div class="sub-project-content">
-            <span class="sub-project-type">Ongoing Research · Thermofluid &amp; FEA Modeling</span>
-            <h4 class="sub-project-title">Electro-Thermal &amp; Conjugate Heat Transfer in DC-Link Capacitors</h4>
-            <p class="sub-project-desc">
-              Developing 3D coupled finite element numerical models in COMSOL Multiphysics to investigate internal electro-thermal dissipation, core hotspot genesis, and convective dielectric fluid circulation in polypropylene film DC-link capacitors utilized in high-voltage traction converters. Analyzing cooling channel geometries and forced circulation flow paths to mitigate dielectric breakdown risks.
-            </p>
-            <div class="tag-row">
-              <span class="tag accent">Ongoing Research</span>
-              <span class="tag">COMSOL Multiphysics</span>
-              <span class="tag">Conjugate Heat Transfer</span>
-              <span class="tag">DC-Link Capacitors</span>
-              <span class="tag">CFD &amp; Thermal Dissipation</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2: Power Module Solder Joints -->
-        <div class="sub-project-card retro-card">
-          <div class="sub-project-icon"><i class="fa-solid fa-fire-burner"></i></div>
-          <div class="sub-project-content">
-            <span class="sub-project-type">FEA &amp; Reliability Simulation</span>
-            <h4 class="sub-project-title">Thermomechanical Simulation of Power Module Solder Joints</h4>
-            <p class="sub-project-desc">
-              Constructed a 2D half-symmetry coupled thermal-structural FEA model in COMSOL Multiphysics replicating failure mechanisms in Single-Sided Cooling (SSC) power modules. Implemented nonlinear Anand Viscoplasticity for 60Sn40Pb solder and Morrow fatigue model to predict thermal cycle lifetimes under cyclic thermal loading (&Delta;T<sub>j</sub> &approx; 120&deg;C).
-            </p>
-            <div class="tag-row">
-              <span class="tag">COMSOL Multiphysics</span>
-              <span class="tag">Anand Viscoplasticity</span>
-              <span class="tag">Morrow Fatigue</span>
-              <span class="tag">Thermal-Stress Coupling</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3: Macaulay Beam Deflection Solver -->
-        <div class="sub-project-card retro-card">
-          <div class="sub-project-icon"><i class="fa-solid fa-chart-line"></i></div>
-          <div class="sub-project-content">
-            <span class="sub-project-type">Computational Mechanics Engine</span>
-            <h4 class="sub-project-title">Beam Deflection Solver via Macaulay's Singularity Method</h4>
-            <p class="sub-project-desc">
-              Developed a unified Python structural analysis engine utilizing Macaulay bracketed singularity functions. Eliminates manual multi-segment boundary matching and automates continuous shear force diagrams (SFD), bending moment diagrams (BMD), and elastic deflection profiles under complex multi-point loads and moments.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">NumPy</span>
-              <span class="tag">Matplotlib</span>
-              <span class="tag">Boundary Value Formulations</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ======= ACHIEVEMENTS ======= -->
   <section id="achievements" class="section" aria-label="Achievements section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">05 &mdash; Achievements</span>
+        <span class="section-label">05 / Achievements</span>
         <h2 class="section-title">Milestones &amp; Honors</h2>
-        <div class="section-title-line"></div>
       </div>
 
       <div class="achieve-grid">
@@ -522,9 +594,8 @@
   <section id="eca" class="section" aria-label="Extracurricular activities section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">06 &mdash; Beyond Academics</span>
+        <span class="section-label">06 / Beyond Academics</span>
         <h2 class="section-title">Leadership &amp; Passions</h2>
-        <div class="section-title-line"></div>
       </div>
 
       <div class="eca-layout">
@@ -593,7 +664,7 @@
         <div class="eca-photos-col">
           <div class="eca-photo-item retro-card">
             <div class="photo-container">
-              <img src="images/chess1.jpg" loading="lazy" decoding="async"
+              <img src="images/chess-award.webp" loading="lazy" decoding="async"
                 alt="Receiving prize from GM Niaz Morshed, the first Grandmaster of the Subcontinent" />
             </div>
             <div class="eca-photo-caption">
@@ -602,7 +673,7 @@
           </div>
           <div class="eca-photo-item retro-card">
             <div class="photo-container">
-              <img src="images/chess2.jpg" loading="lazy" decoding="async" alt="Intra-Hall Chess Championship Trophy" />
+              <img src="images/chess-cup.webp" loading="lazy" decoding="async" alt="Intra-Hall Chess Championship Trophy" />
             </div>
             <div class="eca-photo-caption">
               <strong>Championship Trophy:</strong> Intra-Hall Chess Tournament victory at BUET.
@@ -617,9 +688,8 @@
   <section id="contact" class="section" aria-label="Contact section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">07 &mdash; Contact</span>
+        <span class="section-label">07 / Contact</span>
         <h2 class="section-title">Let's Connect</h2>
-        <div class="section-title-line"></div>
         <p class="section-sub">
           Open to research collaborations, robotics &amp; CAE internships, and exciting technical challenges.
         </p>
@@ -663,6 +733,8 @@
     </div>
   </section>
 
+  </main>
+
   <!-- ======= FOOTER ======= -->
   <footer class="site-footer" role="contentinfo">
     <div class="footer-inner">
@@ -679,7 +751,7 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=mechanical"></script>
 </body>
 
 </html>
