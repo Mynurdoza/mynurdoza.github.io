@@ -13,12 +13,13 @@
   <meta property="og:description"
     content="Mechanical Engineering student at BUET — Robotics, Multiphysics Simulation, and beyond." />
   <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f4ead5" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:wght@400;500;700;800&family=Space+Mono:wght@400;700&display=swap"
     rel="stylesheet" />
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -26,9 +27,6 @@
 </head>
 
 <body>
-
-  <!-- Dynamic Cursor Glow Effect -->
-  <div class="cursor-glow" id="cursor-glow"></div>
 
   <!-- ======= NAVBAR ======= -->
   <nav id="navbar" role="navigation" aria-label="Main navigation">
@@ -53,28 +51,12 @@
 
   <!-- ======= HERO ======= -->
   <section id="hero" class="hero" aria-label="Hero section">
-    <canvas id="particles-canvas"></canvas>
-    <div class="hero-mesh"></div>
-    <div class="hero-radial-glow"></div>
+    <div class="hero-sunburst" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <div class="hero-photo-container">
-        <div class="hero-photo-ring"></div>
-        <div class="hero-photo-orbit">
-          <span class="orbit-node node-1"></span>
-          <span class="orbit-node node-2"></span>
-        </div>
-        <div class="hero-photo" id="hero-photo-slot">
-          <img src="images/profile.jpg?v=3" alt="K.M. Mynurdoza" id="hero-img"
-            onerror="this.style.display='none';this.parentElement.classList.add('no-photo')" />
-          <div class="photo-fallback"><span>KM</span></div>
-        </div>
-        <div class="hero-photo-pulse"></div>
-      </div>
-
       <div class="hero-text">
         <div class="hero-greeting">Hello, I'm</div>
-        <h1 class="hero-name">K.M. <span class="gradient-text">Mynurdoza</span></h1>
+        <h1 class="hero-name">K.M. <span class="hero-name-accent">Mynurdoza</span></h1>
         <p class="hero-tagline">
           <span class="tagline-word">Engineer</span>
           <span class="tagline-dot"></span>
@@ -90,7 +72,7 @@
           <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
             <i class="fa-solid fa-rocket"></i> Explore Work
           </a>
-          <a href="#contact" class="btn btn-glass" id="hero-cta-contact">
+          <a href="#contact" class="btn btn-outline" id="hero-cta-contact">
             <i class="fa-solid fa-paper-plane"></i> Get in Touch
           </a>
         </div>
@@ -107,6 +89,17 @@
           </a>
         </div>
       </div>
+
+      <div class="hero-photo-container">
+        <div class="hero-arch">
+          <div class="hero-photo" id="hero-photo-slot">
+            <img src="images/profile.jpg?v=3" alt="K.M. Mynurdoza" id="hero-img"
+              onerror="this.style.display='none';this.parentElement.classList.add('no-photo')" />
+            <div class="photo-fallback"><span>KM</span></div>
+          </div>
+        </div>
+        <div class="hero-sticker" aria-hidden="true">BUET<small>Mech. Engg.</small></div>
+      </div>
     </div>
 
     <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
@@ -116,6 +109,14 @@
       <span>Scroll</span>
     </a>
   </section>
+
+  <!-- ======= TICKER ======= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group"><span>Robotics</span><i>&#10022;</i><span>Multiphysics Simulation</span><i>&#10022;</i><span>FEA / CFD</span><i>&#10022;</i><span>SolidWorks</span><i>&#10022;</i><span>COMSOL</span><i>&#10022;</i><span>Embedded Systems</span><i>&#10022;</i><span>Chess</span><i>&#10022;</i><span>Astronomy</span><i>&#10022;</i></div>
+      <div class="marquee-group"><span>Robotics</span><i>&#10022;</i><span>Multiphysics Simulation</span><i>&#10022;</i><span>FEA / CFD</span><i>&#10022;</i><span>SolidWorks</span><i>&#10022;</i><span>COMSOL</span><i>&#10022;</i><span>Embedded Systems</span><i>&#10022;</i><span>Chess</span><i>&#10022;</i><span>Astronomy</span><i>&#10022;</i></div>
+    </div>
+  </div>
 
   <!-- ======= ABOUT ======= -->
   <section id="about" class="section" aria-label="About section">
@@ -128,11 +129,10 @@
 
       <div class="about-grid">
         <div class="about-photo-wrap">
-          <div class="about-photo glass-card">
-            <img src="images/about.jpg" alt="K.M. Mynurdoza at BUET" id="about-img" />
-            <div class="about-photo-shine"></div>
+          <div class="about-photo retro-card">
+            <img src="images/about.jpg" loading="lazy" decoding="async" alt="K.M. Mynurdoza at BUET" id="about-img" />
           </div>
-          <div class="about-location-badge glass-card">
+          <div class="about-location-badge retro-card">
             <i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh
           </div>
         </div>
@@ -168,7 +168,7 @@
           <div class="timeline-marker">
             <div class="timeline-dot active"></div>
           </div>
-          <div class="timeline-card glass-card">
+          <div class="timeline-card retro-card">
             <div class="timeline-header">
               <div>
                 <span class="timeline-degree">Undergraduate Studies</span>
@@ -198,7 +198,7 @@
           <div class="timeline-marker">
             <div class="timeline-dot"></div>
           </div>
-          <div class="timeline-card glass-card">
+          <div class="timeline-card retro-card">
             <div class="timeline-header">
               <div>
                 <span class="timeline-degree">Secondary &amp; Higher Secondary</span>
@@ -234,8 +234,7 @@
       </div>
 
       <div class="skills-grid">
-        <div class="skill-card glass-card" id="skill-simulation">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-simulation">
           <div class="skill-icon-wrap"><i class="fa-solid fa-atom"></i></div>
           <h3>CAE &amp; Multiphysics Simulation</h3>
           <p class="skill-card-desc">Coupled field simulations, stress validation, and thermal fatigue analysis.</p>
@@ -249,8 +248,7 @@
           </div>
         </div>
 
-        <div class="skill-card glass-card" id="skill-cad">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-cad">
           <div class="skill-icon-wrap"><i class="fa-solid fa-drafting-compass"></i></div>
           <h3>CAD &amp; Prototyping</h3>
           <p class="skill-card-desc">High-precision 3D assemblies, kinematic synthesis, and physical fabrication.</p>
@@ -264,8 +262,7 @@
           </div>
         </div>
 
-        <div class="skill-card glass-card" id="skill-robotics">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-robotics">
           <div class="skill-icon-wrap"><i class="fa-solid fa-robot"></i></div>
           <h3>Robotics &amp; Embedded Systems</h3>
           <p class="skill-card-desc">Autonomous motion control, real-time kinematics, and microcontroller firmware.</p>
@@ -279,8 +276,7 @@
           </div>
         </div>
 
-        <div class="skill-card glass-card" id="skill-programming">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-programming">
           <div class="skill-icon-wrap"><i class="fa-solid fa-code"></i></div>
           <h3>Scientific Computing &amp; Code</h3>
           <p class="skill-card-desc">Numerical methods, engineering simulation algorithms, and performance code.</p>
@@ -294,8 +290,7 @@
           </div>
         </div>
 
-        <div class="skill-card glass-card" id="skill-tools">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-tools">
           <div class="skill-icon-wrap"><i class="fa-solid fa-screwdriver-wrench"></i></div>
           <h3>Developer &amp; Research Tools</h3>
           <p class="skill-card-desc">Engineering workflows for version control, document production, and analysis.</p>
@@ -308,8 +303,7 @@
           </div>
         </div>
 
-        <div class="skill-card glass-card" id="skill-experimental">
-          <div class="skill-card-shine"></div>
+        <div class="skill-card retro-card" id="skill-experimental">
           <div class="skill-icon-wrap"><i class="fa-solid fa-flask-vial"></i></div>
           <h3>Laboratory &amp; Leadership</h3>
           <p class="skill-card-desc">Mechanical test benches, technical writing, leadership, and project execution.</p>
@@ -335,11 +329,11 @@
       </div>
 
       <!-- Featured Telescope Project with Image Slider -->
-      <div class="project-featured glass-card" id="project-beyond-horizon">
+      <div class="project-featured retro-card" id="project-beyond-horizon">
         <div class="project-gallery">
           <div class="project-slider" id="project-slider">
             <div class="slide active">
-              <img src="images/20260926_171130.jpg" alt="Beyond Horizon Automated Telescope Mount" />
+              <img src="images/20260926_171130.jpg" loading="lazy" decoding="async" alt="Beyond Horizon Automated Telescope Mount" />
               <div class="slide-caption">Dual-axis Alt-Azimuth mount during field testing</div>
             </div>
             <div class="slide">
@@ -399,7 +393,7 @@
       <!-- Additional Engineering & Research Projects Subgrid -->
       <div class="projects-subgrid">
         <!-- Project 1: Ongoing DC-Link Capacitor Research -->
-        <div class="sub-project-card glass-card">
+        <div class="sub-project-card retro-card">
           <div class="sub-project-icon"><i class="fa-solid fa-bolt"></i></div>
           <div class="sub-project-content">
             <span class="sub-project-type">Ongoing Research · Thermofluid &amp; FEA Modeling</span>
@@ -418,7 +412,7 @@
         </div>
 
         <!-- Project 2: Power Module Solder Joints -->
-        <div class="sub-project-card glass-card">
+        <div class="sub-project-card retro-card">
           <div class="sub-project-icon"><i class="fa-solid fa-fire-burner"></i></div>
           <div class="sub-project-content">
             <span class="sub-project-type">FEA &amp; Reliability Simulation</span>
@@ -436,7 +430,7 @@
         </div>
 
         <!-- Project 3: Macaulay Beam Deflection Solver -->
-        <div class="sub-project-card glass-card">
+        <div class="sub-project-card retro-card">
           <div class="sub-project-icon"><i class="fa-solid fa-chart-line"></i></div>
           <div class="sub-project-content">
             <span class="sub-project-type">Computational Mechanics Engine</span>
@@ -467,7 +461,7 @@
 
       <div class="achieve-grid">
         <!-- 1. IBCOL -->
-        <div class="achieve-card glass-card gold-card" id="achieve-ibcol">
+        <div class="achieve-card retro-card gold-card" id="achieve-ibcol">
           <div class="achieve-badge-pill">Global Honor</div>
           <div class="achieve-icon gold"><i class="fa-solid fa-earth-americas"></i></div>
           <div class="achieve-body">
@@ -482,7 +476,7 @@
         </div>
 
         <!-- 2. BdPhO -->
-        <div class="achieve-card glass-card gold-card" id="achieve-bdpho">
+        <div class="achieve-card retro-card gold-card" id="achieve-bdpho">
           <div class="achieve-badge-pill">National Winner</div>
           <div class="achieve-icon gold"><i class="fa-solid fa-trophy"></i></div>
           <div class="achieve-body">
@@ -497,7 +491,7 @@
         </div>
 
         <!-- 3. BdMO (Consolidated single clean card) -->
-        <div class="achieve-card glass-card" id="achieve-bdmo">
+        <div class="achieve-card retro-card" id="achieve-bdmo">
           <div class="achieve-icon"><i class="fa-solid fa-medal"></i></div>
           <div class="achieve-body">
             <div class="achieve-year">2022 &ndash; 2023</div>
@@ -509,7 +503,7 @@
           </div>
         </div>
         <!-- 4. IAAC -->
-        <div class="achieve-card glass-card" id="achieve-iaac">
+        <div class="achieve-card retro-card" id="achieve-iaac">
           <div class="achieve-icon"><i class="fa-solid fa-satellite"></i></div>
           <div class="achieve-body">
             <div class="achieve-year">2020</div>
@@ -536,7 +530,7 @@
       <div class="eca-layout">
         <div class="eca-cards-col">
           <!-- Chess.com Ambassador -->
-          <div class="eca-card glass-card highlight-card" id="eca-chesscom">
+          <div class="eca-card retro-card highlight-card" id="eca-chesscom">
             <div class="eca-icon-wrap"><i class="fa-solid fa-crown"></i></div>
             <div class="eca-content">
               <div class="eca-badge">Academic Year 2026 &ndash; 2027</div>
@@ -548,7 +542,7 @@
           </div>
 
           <!-- FIDE Rated Chess Player -->
-          <div class="eca-card glass-card" id="eca-chess-fide">
+          <div class="eca-card retro-card" id="eca-chess-fide">
             <div class="eca-icon-wrap"><i class="fa-solid fa-chess-knight"></i></div>
             <div class="eca-content">
               <div class="eca-badge">FIDE Rated</div>
@@ -560,7 +554,7 @@
           </div>
 
           <!-- BUET Chess Club Treasurer -->
-          <div class="eca-card glass-card" id="eca-buet-chess">
+          <div class="eca-card retro-card" id="eca-buet-chess">
             <div class="eca-icon-wrap"><i class="fa-solid fa-chess"></i></div>
             <div class="eca-content">
               <div class="eca-badge">Jul 2026 &ndash; Present</div>
@@ -572,7 +566,7 @@
           </div>
 
           <!-- IMechE Affiliate -->
-          <div class="eca-card glass-card" id="eca-imeche">
+          <div class="eca-card retro-card" id="eca-imeche">
             <div class="eca-icon-wrap"><i class="fa-solid fa-gear"></i></div>
             <div class="eca-content">
               <div class="eca-badge">Professional Member</div>
@@ -584,7 +578,7 @@
           </div>
 
           <!-- Traveller & Explorer -->
-          <div class="eca-card glass-card" id="eca-travel">
+          <div class="eca-card retro-card" id="eca-travel">
             <div class="eca-icon-wrap"><i class="fa-solid fa-plane-departure"></i></div>
             <div class="eca-content">
               <div class="eca-badge">Exploration</div>
@@ -597,18 +591,18 @@
         </div>
 
         <div class="eca-photos-col">
-          <div class="eca-photo-item glass-card">
+          <div class="eca-photo-item retro-card">
             <div class="photo-container">
-              <img src="images/chess1.jpg"
+              <img src="images/chess1.jpg" loading="lazy" decoding="async"
                 alt="Receiving prize from GM Niaz Morshed, the first Grandmaster of the Subcontinent" />
             </div>
             <div class="eca-photo-caption">
               <strong>Award Ceremony:</strong> Receiving prize from GM Niaz Morshed &mdash; First Grandmaster of South Asia.
             </div>
           </div>
-          <div class="eca-photo-item glass-card">
+          <div class="eca-photo-item retro-card">
             <div class="photo-container">
-              <img src="images/chess2.jpg" alt="Intra-Hall Chess Championship Trophy" />
+              <img src="images/chess2.jpg" loading="lazy" decoding="async" alt="Intra-Hall Chess Championship Trophy" />
             </div>
             <div class="eca-photo-caption">
               <strong>Championship Trophy:</strong> Intra-Hall Chess Tournament victory at BUET.
@@ -632,28 +626,28 @@
       </div>
 
       <div class="contact-grid">
-        <a href="mailto:mynurdoza@gmail.com" class="contact-card glass-card" id="contact-email">
+        <a href="mailto:mynurdoza@gmail.com" class="contact-card retro-card" id="contact-email">
           <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
           <span class="contact-label">Email</span>
           <span class="contact-value">mynurdoza@gmail.com</span>
           <span class="contact-action">Send Email <i class="fa-solid fa-arrow-right"></i></span>
         </a>
 
-        <a href="https://github.com/Mynurdoza" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contact-github">
+        <a href="https://github.com/Mynurdoza" target="_blank" rel="noopener noreferrer" class="contact-card retro-card" id="contact-github">
           <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
           <span class="contact-label">GitHub</span>
           <span class="contact-value">github.com/Mynurdoza</span>
           <span class="contact-action">Follow Projects <i class="fa-solid fa-arrow-right"></i></span>
         </a>
 
-        <a href="https://www.linkedin.com/in/mynurdoza/" target="_blank" rel="noopener noreferrer" class="contact-card glass-card" id="contact-linkedin">
+        <a href="https://www.linkedin.com/in/mynurdoza/" target="_blank" rel="noopener noreferrer" class="contact-card retro-card" id="contact-linkedin">
           <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
           <span class="contact-label">LinkedIn</span>
           <span class="contact-value">linkedin.com/in/mynurdoza</span>
           <span class="contact-action">Connect <i class="fa-solid fa-arrow-right"></i></span>
         </a>
 
-        <div class="contact-card glass-card static" id="contact-location">
+        <div class="contact-card retro-card static" id="contact-location">
           <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
           <span class="contact-label">Location</span>
           <span class="contact-value">Dhaka, Bangladesh</span>
